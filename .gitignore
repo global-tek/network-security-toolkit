@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Reports and captures
+reports/*.txt
+reports/*.html
+reports/*.json
+reports/*.csv
+reports/*.cap
+reports/*.pcap
+!reports/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Configuration (if contains sensitive data)
+config/local_settings.yaml
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

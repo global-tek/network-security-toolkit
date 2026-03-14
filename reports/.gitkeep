@@ -1,0 +1,8 @@
+# reports directory
+# Contains generated security assessment reports
+*.txt
+*.html
+*.json
+*.csv
+*.cap
+*.pcap

@@ -1,0 +1,41 @@
+# Network Security Testing Toolkit Configuration
+
+# Authorization settings
+authorization:
+  require_confirmation: true
+  log_all_activities: true
+  authorized_networks: []  # Add BSSIDs of authorized networks
+  
+# Scanning parameters
+scanning:
+  default_interface: "wlan0"
+  channel_hop_interval: 0.5  # seconds
+  scan_duration: 60  # seconds
+  channels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  
+# Security testing
+testing:
+  handshake_timeout: 300  # seconds
+  deauth_count: 3
+  packet_capture_limit: 10000
+  verbose_output: true
+  
+# Analysis
+analysis:
+  weak_encryption_types: ["WEP", "WPA"]
+  minimum_signal_strength: -80  # dBm
+  rogue_ap_detection: true
+  
+# Reporting
+reporting:
+  output_directory: "reports"
+  format: "html"  # html, pdf, json
+  include_screenshots: true
+  timestamp_format: "%Y%m%d_%H%M%S"
+  
+# Logging
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  log_file: "logs/toolkit.log"
+  max_log_size: 10485760  # 10MB
+  backup_count: 5
